@@ -9,4 +9,3 @@ It’s also a puzzle and not just a place of peril. Each decision is critical, b
 Collecting things in victory isn’t the main thing, it’s about outwitting the enemies and conquering the tests of the digital realm. The winners will only come from the most skillful and strategic players.
 
 
-![](https://github.com/mateen-ali1/Pixel-Pursuit-Survival-Saga-1/blob/main/Picture1.png)
